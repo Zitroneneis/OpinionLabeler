@@ -6,6 +6,10 @@
    "path": "^/(interactive/)?\\d{4}/\\d{2}/\\d{2}/opinion/"
   },
   {
+   "host": "nytimes.com",
+   "path": "^/video/opinion/"
+  },
+  {
    "host": "washingtonpost.com",
    "path": "^/opinions/"
   },

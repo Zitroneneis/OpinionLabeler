@@ -10,6 +10,7 @@ const decide = (address: string, title = "") => rules.classify(cleanUrl(address)
 const opinion: [address: string, title?: string][] = [
   ["https://www.nytimes.com/2026/12/25/opinion/farm-bill-fuel-prices.html"],
   ["https://www.nytimes.com/interactive/2026/12/25/opinion/made-up.html"],
+  ["https://www.nytimes.com/video/opinion/100000011318915/the-devastating-ripple-effects-of-the-usaid-cuts.html"],
   ["https://washingtonpost.com/opinions/2026/12/25/democrats-may-resist-reckless-progressive-drive-pack-supreme-court"],
   ["https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner"],
   ["https://www.theguardian.com/global/commentisfree/2026/dec/22/made-up"],
