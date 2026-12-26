@@ -1,0 +1,22 @@
+# Runs the labeler at boot and restarts it after a crash.
+[Unit]
+Description=Bluesky opinion labeler
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+WorkingDirectory=/opt/opinion-labeler
+ExecStart=/usr/bin/node --disable-warning=ExperimentalWarning src/main.ts
+Environment=DATABASE_PATH=/var/lib/opinion-labeler/labeler.db
+DynamicUser=yes
+StateDirectory=opinion-labeler
+Restart=always
+RestartSec=10
+MemoryMax=400M
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+
+[Install]
+WantedBy=multi-user.target

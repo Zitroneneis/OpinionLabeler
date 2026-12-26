@@ -1,0 +1,151 @@
+{
+ "note": "Match on hostname (or any subdomain) plus URL path, ignoring query string and fragment. 'path' and 'title' are case-insensitive regexes. 'analysis' rules are for a separate, softer label.",
+ "url_rules": [
+  {
+   "host": "nytimes.com",
+   "path": "^/(interactive/)?\\d{4}/\\d{2}/\\d{2}/opinion/"
+  },
+  {
+   "host": "washingtonpost.com",
+   "path": "^/opinions/"
+  },
+  {
+   "host": "theguardian.com",
+   "path": "^/([a-z-]+/)?commentisfree/"
+  },
+  {
+   "host": "wsj.com",
+   "path": "^/opinion/"
+  },
+  {
+   "host": "usatoday.com",
+   "path": "^/story/opinion/"
+  },
+  {
+   "host": "latimes.com",
+   "path": "^/opinion/"
+  },
+  {
+   "host": "nypost.com",
+   "path": "^/\\d{4}/\\d{2}/\\d{2}/opinion/"
+  },
+  {
+   "host": "foxnews.com",
+   "path": "^/opinion/"
+  },
+  {
+   "host": "ms.now",
+   "path": "^/opinion/"
+  },
+  {
+   "host": "msnbc.com",
+   "path": "^/opinion/"
+  },
+  {
+   "host": "bloomberg.com",
+   "path": "^/opinion/"
+  },
+  {
+   "host": "thehill.com",
+   "path": "^/opinion/"
+  },
+  {
+   "host": "aljazeera.com",
+   "path": "^/opinions/"
+  },
+  {
+   "host": "cnn.com",
+   "path": "^/\\d{4}/\\d{2}/\\d{2}/opinions/"
+  },
+  {
+   "host": "nbcnews.com",
+   "path": "^/think/opinion/"
+  },
+  {
+   "host": "independent.co.uk",
+   "path": "^/voices/"
+  },
+  {
+   "host": "economist.com",
+   "path": "^/leaders/"
+  },
+  {
+   "host": "reuters.com",
+   "path": "^/(commentary/)?breakingviews/"
+  },
+  {
+   "host": "theatlantic.com",
+   "path": "^/ideas/"
+  }
+ ],
+ "title_rules": [
+  {
+   "host": "nyti.ms",
+   "title": "^opinion \\| "
+  },
+  {
+   "host": "politico.com",
+   "title": "^opinion \\| "
+  },
+  {
+   "host": "newsweek.com",
+   "title": "\\| opinion$"
+  },
+  {
+   "host": "npr.org",
+   "title": "^opinion: "
+  },
+  {
+   "host": "yahoo.com",
+   "title": "^(editorial|contributor|opinion|column|commentary): "
+  }
+ ],
+ "page_rules": [
+  {
+   "host": "time.com",
+   "any_of": [
+    "meta article:opinion = true",
+    "JSON-LD @type = OpinionNewsArticle"
+   ]
+  }
+ ],
+ "shorteners_to_expand": [
+  "nyti.ms",
+  "wapo.st",
+  "on.wsj.com",
+  "on.ft.com",
+  "trib.al",
+  "bit.ly"
+ ],
+ "analysis_rules": [
+  {
+   "host": "washingtonpost.com",
+   "title": "^(analysis|column|perspective) \\| "
+  },
+  {
+   "host": "cnn.com",
+   "title": "^analysis: "
+  },
+  {
+   "host": "cnn.com",
+   "path": "-analysis(/|$)"
+  }
+ ],
+ "confidence": {
+  "grey_area": [
+   "theatlantic.com",
+   "reuters.com"
+  ],
+  "thin_evidence": [
+   "independent.co.uk"
+  ],
+  "historical_only": [
+   "cnn.com",
+   "nbcnews.com",
+   "msnbc.com"
+  ],
+  "not_covered": [
+   "ft.com"
+  ]
+ }
+}

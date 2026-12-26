@@ -1,0 +1,28 @@
+{
+  "name": "opinion-labeler",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Finds Bluesky posts that link to opinion pieces from news organizations",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/main.ts",
+    "report": "node --disable-warning=ExperimentalWarning src/report.ts",
+    "sample": "node --disable-warning=ExperimentalWarning src/sample.ts",
+    "check": "node --disable-warning=ExperimentalWarning src/check.ts",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.ts\"",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@atproto/lex": "^0.8.5",
+    "@bsky/jetstream": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/ws": "^8.18.2",
+    "typescript": "^7.1.2",
+    "ws": "^8.23.4"
+  }
+}
